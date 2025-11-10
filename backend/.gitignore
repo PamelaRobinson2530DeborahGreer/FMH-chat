@@ -1,0 +1,49 @@
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 编译输出
+dist/
+build/
+*.tsbuildinfo
+
+# 日志
+logs/
+*.log
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 上传文件
+uploads/
+
+# 调试
+.pnp.*
+.yarn/
+
+# PM2
+.pm2/

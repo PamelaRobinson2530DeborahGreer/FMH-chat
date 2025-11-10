@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f9f6f5;
+  --panel: #ffffff;
+  --sidebar: #f3f5fa;
+  --mine: #eae6ff;
+  --accent: #6f73ff;
+  --text: #333333;
+  --muted: #8c8f9a;
+  --radius-lg: 18px;
+  --radius-sm: 12px;
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(111, 115, 255, 0.3);
+  border-radius: 9999px;
+}
